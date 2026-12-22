@@ -1,0 +1,65 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>音乐奖项与获奖人物档案</title>
+<style>
+:root{--bg:#f5f5f7;--card:#fff;--ink:#1d1d1f;--sub:#6e6e73;--faint:#86868b;--line:rgba(0,0,0,.08);--blue:#0071e3;--shadow:0 2px 12px rgba(0,0,0,.04),0 8px 28px rgba(0,0,0,.05);--glass:rgba(250,250,252,.78)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--ink);line-height:1.55;-webkit-font-smoothing:antialiased;font-size:15px}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:980px;margin:0 auto;padding:0 22px}
+nav{position:sticky;top:0;z-index:50;background:var(--glass);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid var(--line)}
+nav .wrap{height:52px;display:flex;align-items:center;justify-content:space-between}
+nav .brand{font-size:15px;font-weight:600;display:flex;align-items:center;gap:8px}
+nav .brand .dot{width:9px;height:9px;border-radius:50%;background:var(--blue)}
+nav .gh{font-size:12px;color:var(--blue);font-weight:500}
+.hero{text-align:center;padding:88px 22px 56px;background:linear-gradient(180deg,#fff 0%,var(--bg) 100%)}
+.hero .kicker{font-size:12px;font-weight:600;letter-spacing:.14em;color:var(--blue);text-transform:uppercase;margin-bottom:16px}
+.hero h1{font-size:clamp(34px,7vw,60px);font-weight:700;letter-spacing:-.045em;line-height:1.08;margin-bottom:14px}
+.hero h1 small{display:block;font-size:clamp(15px,2.4vw,20px);font-weight:500;color:var(--sub);letter-spacing:-.01em;margin-top:10px}
+.hero .lead{max-width:660px;margin:20px auto 0;font-size:17px;color:var(--sub);line-height:1.6}
+section{padding:20px 0 44px}
+section h2{font-size:clamp(22px,4vw,30px);font-weight:700;letter-spacing:-.03em;margin-bottom:6px}
+section .sub{color:var(--faint);font-size:13px;margin-bottom:22px}
+.entry{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:30px 30px 28px;box-shadow:var(--shadow);transition:.25s;display:block;position:relative;overflow:hidden}
+.card:hover{transform:translateY(-3px);box-shadow:0 12px 34px rgba(0,0,0,.09)}
+.card .no{font:700 12px/1 -apple-system,sans-serif;color:var(--blue);letter-spacing:.06em}
+.card h3{font-size:26px;font-weight:700;letter-spacing:-.025em;margin:12px 0 6px}
+.card .en{font-size:12px;color:var(--faint);margin-bottom:14px}
+.card .desc{font-size:14px;color:var(--sub);line-height:1.65;min-height:70px}
+.card .f{display:flex;gap:16px;font-size:11.5px;color:var(--faint);border-top:1px solid var(--line);padding-top:15px;margin-top:14px}
+.card .f b{color:var(--ink);font-weight:600}
+.card .arrow{position:absolute;right:26px;top:26px;font-size:20px;color:var(--blue);transition:.2s}
+.card:hover .arrow{transform:translate(3px,-3px)}
+footer{text-align:center;padding:36px 22px 60px;color:var(--faint);font-size:12px;border-top:1px solid var(--line);margin-top:20px}
+footer b{color:var(--sub);font-weight:600}
+@media(max-width:720px){.entry{grid-template-columns:1fr}.hero{padding:64px 22px 44px}}
+</style></head><body>
+<nav><div class="wrap"><div class="brand"><span class="dot"></span>音乐档案 <span style="color:var(--faint);font-weight:400">/ Music Archive</span></div><a class="gh" href="https://github.com/JackQi748/music-awards-archive" target="_blank" rel="noopener">GitHub ↗</a></div></nav>
+<header class="hero"><div class="wrap">
+<div class="kicker">The Music Archive · 2026</div>
+<h1>音乐奖项与获奖人物档案<small>Music Awards &amp; Winner Profiles</small></h1>
+<p class="lead">20 项国际与华语音乐大奖的历届获奖记录，与 507 位获奖者的独立人物档案。两大档案相互索引，可从任一入口进入。</p>
+</div></header>
+<div class="wrap"><section>
+<h2>档案入口</h2>
+<div class="sub">选择一份档案开始浏览</div>
+<div class="entry">
+<a class="card" href="音乐奖项档案/00_汇总_音乐奖项总览.html">
+<span class="arrow">↗</span><span class="no">ARCHIVE 01</span>
+<h3>音乐奖项档案</h3><div class="en">Music Awards Archive</div>
+<div class="desc">格莱美、奥斯卡音乐、金曲奖等 20 项国际与华语音乐大奖，每项独立成页，收录第一届至今的核心大奖获奖者，附背景、代表作与贡献简介。</div>
+<div class="f"><span>奖项 <b>20</b> 项</span><span>获奖记录 <b>1227</b> 条</span><span>页面 <b>21</b></span></div>
+</a>
+<a class="card" href="获奖人物档案/00_索引_507位获奖人物档案.html">
+<span class="arrow">↗</span><span class="no">ARCHIVE 02</span>
+<h3>获奖人物档案</h3><div class="en">Winner Profiles Archive</div>
+<div class="desc">从上述奖项历届获奖者中整理的 507 位人物，每人一份 11 章节独立档案，含职业轨迹、获奖作品、荣誉全录与阶段模型，支持搜索与筛选。</div>
+<div class="f"><span>人物 <b>507</b> 位</span><span>获奖记录 <b>1203</b> 条</span><span>页面 <b>508</b></span></div>
+</a>
+</div>
+</section></div>
+<footer><div class="wrap"><p><b>关于本站</b> · 覆盖国际与华语音乐奖项及获奖者，档案数据为「核心大奖代表性选录」，唱片与作品信息以主流权威资料为准。检索整理截至 2026 年 12 月。</p>
+<p style="margin-top:8px">音乐档案 · 整理日期 2026-12-22 · 供人物了解与内容研究使用</p></div></footer>
+</body></html>

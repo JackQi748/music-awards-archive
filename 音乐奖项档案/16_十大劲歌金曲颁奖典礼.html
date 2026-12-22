@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>十大劲歌金曲颁奖典礼 — 历届获奖者全记录｜音乐奖项档案</title>
+<style>
+:root{
+  --bg:#f5f5f7; --card:#ffffff; --ink:#1d1d1f; --sub:#6e6e73; --faint:#86868b;
+  --line:rgba(0,0,0,.08); --blue:#0071e3; --blue-d:#0058b0;
+  --shadow:0 2px 12px rgba(0,0,0,.04),0 8px 28px rgba(0,0,0,.05);
+  --glass:rgba(250,250,252,.78);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  background:var(--bg);color:var(--ink);line-height:1.55;-webkit-font-smoothing:antialiased;font-size:15px}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:980px;margin:0 auto;padding:0 22px}
+/* 毛玻璃导航 */
+nav{position:sticky;top:0;z-index:50;background:var(--glass);backdrop-filter:saturate(180%) blur(20px);
+  -webkit-backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid var(--line)}
+nav .wrap{height:52px;display:flex;align-items:center;justify-content:space-between}
+nav .brand{font-size:15px;font-weight:600;letter-spacing:-.01em;display:flex;align-items:center;gap:8px}
+nav .brand .dot{width:9px;height:9px;border-radius:50%;background:var(--blue)}
+nav .links{display:flex;gap:22px;font-size:12px;color:var(--sub)}
+nav .links a:hover{color:var(--blue)}
+nav .back{font-size:12px;color:var(--blue);font-weight:500}
+/* Hero */
+.hero{text-align:center;padding:76px 22px 52px;background:linear-gradient(180deg,#fff 0%,var(--bg) 100%)}
+.hero .kicker{font-size:12px;font-weight:600;letter-spacing:.14em;color:var(--blue);text-transform:uppercase;margin-bottom:16px}
+.hero h1{font-size:clamp(38px,7vw,64px);font-weight:700;letter-spacing:-.045em;line-height:1.06;margin-bottom:14px}
+.hero h1 small{display:block;font-size:clamp(15px,2.4vw,21px);font-weight:500;color:var(--sub);letter-spacing:-.01em;margin-top:10px}
+.hero .lead{max-width:660px;margin:20px auto 0;font-size:17px;color:var(--sub);line-height:1.6}
+.hero .meta{margin-top:30px;display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.hero .meta span{background:#fff;border:1px solid var(--line);border-radius:980px;padding:8px 16px;font-size:12px;color:var(--sub);box-shadow:0 1px 3px rgba(0,0,0,.03)}
+.hero .meta b{color:var(--ink);font-weight:600}
+/* 统计条 */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:0 auto 8px;max-width:980px;padding:0 22px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 18px;text-align:center;box-shadow:var(--shadow)}
+.stat .n{font-size:32px;font-weight:700;letter-spacing:-.03em;color:var(--blue)}
+.stat .t{font-size:12px;color:var(--faint);margin-top:4px}
+/* 章节 */
+section{padding:44px 0}
+section h2{font-size:clamp(24px,4vw,32px);font-weight:700;letter-spacing:-.03em;margin-bottom:6px}
+section .sub{color:var(--faint);font-size:13px;margin-bottom:24px}
+.overview{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:30px 32px;box-shadow:var(--shadow)}
+.overview p{font-size:15px;color:var(--sub);margin-bottom:12px}
+.overview p:last-child{margin-bottom:0}
+.overview b{color:var(--ink)}
+.catgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px;margin-top:22px}
+.catcard{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.catcard .cn{font-size:14px;font-weight:600;margin-bottom:4px}
+.catcard .d{font-size:12px;color:var(--faint);line-height:1.5}
+/* 控制条 */
+.controls{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:24px}
+.search{flex:1;min-width:220px;position:relative}
+.search input{width:100%;border:1px solid var(--line);background:var(--card);border-radius:12px;padding:11px 16px 11px 38px;font-size:14px;font-family:inherit;color:var(--ink);outline:none;transition:.2s}
+.search input:focus{border-color:var(--blue);box-shadow:0 0 0 3px rgba(0,113,227,.12)}
+.search svg{position:absolute;left:12px;top:50%;transform:translateY(-50%);width:16px;height:16px;stroke:var(--faint)}
+.filters{display:flex;flex-wrap:wrap;gap:8px}
+.filters button{border:1px solid var(--line);background:var(--card);border-radius:980px;padding:8px 15px;font-size:12px;font-family:inherit;color:var(--sub);cursor:pointer;transition:.2s}
+.filters button:hover{border-color:var(--blue);color:var(--blue)}
+.filters button.on{background:var(--blue);border-color:var(--blue);color:#fff;font-weight:600}
+/* 年代快速跳转 */
+.decadebar{display:flex;gap:8px;overflow-x:auto;padding:2px 2px 14px;margin-bottom:8px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.decadebar::-webkit-scrollbar{display:none}
+.decadebar a{flex:none;font-size:13px;font-weight:600;color:var(--sub);background:var(--card);border:1px solid var(--line);border-radius:980px;padding:7px 15px;transition:.2s;white-space:nowrap}
+.decadebar a:hover{border-color:var(--blue);color:var(--blue)}
+.decadebar a.on{background:var(--blue);border-color:var(--blue);color:#fff}
+.decadebar a .c{font-size:10px;opacity:.65;margin-left:5px;font-weight:500}
+/* 年份时间轴 */
+.timeline{position:relative;padding-left:30px}
+.timeline:before{content:"";position:absolute;left:8px;top:8px;bottom:8px;width:2px;background:linear-gradient(180deg,var(--blue),rgba(0,113,227,.08))}
+.yr{position:relative;margin-bottom:26px;scroll-margin-top:74px}
+.yr:before{content:"";position:absolute;left:-27px;top:22px;width:12px;height:12px;border-radius:50%;background:#fff;border:3px solid var(--blue);box-shadow:0 0 0 4px var(--bg)}
+.yrhead{display:flex;align-items:center;gap:12px;margin-bottom:12px}
+.yrhead .y{display:inline-flex;align-items:center;font-size:19px;font-weight:700;letter-spacing:-.02em;color:var(--blue-d);background:rgba(0,113,227,.09);border-radius:10px;padding:5px 13px}
+.yrhead .e{font-size:12px;color:var(--faint)}
+.awgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}
+.aw{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;box-shadow:var(--shadow);transition:.2s}
+.aw:hover{transform:translateY(-2px);box-shadow:0 6px 20px rgba(0,0,0,.08)}
+.aw .cat{display:inline-block;font-size:10px;font-weight:600;letter-spacing:.04em;color:var(--blue);background:rgba(0,113,227,.08);border-radius:6px;padding:3px 8px;margin-bottom:8px}
+.aw .winner{font-size:16px;font-weight:700;letter-spacing:-.01em;margin-bottom:3px}
+.aw .work{font-size:13px;color:var(--sub);font-style:italic;margin-bottom:8px}
+.aw .bio{font-size:12.5px;color:var(--faint);line-height:1.6}
+.aw mark{background:rgba(0,113,227,.16);color:inherit;border-radius:3px;padding:0 2px}
+.empty{text-align:center;color:var(--faint);padding:50px;font-size:14px}
+/* 汇总页网格 */
+.idxgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
+.idxcard{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px;box-shadow:var(--shadow);transition:.25s;display:block}
+.idxcard:hover{transform:translateY(-3px);box-shadow:0 10px 30px rgba(0,0,0,.09)}
+.idxcard .top{display:flex;align-items:center;justify-content:space-between;margin-bottom:14px}
+.idxcard .no{font:700 12px/1 -apple-system,sans-serif;color:var(--blue);letter-spacing:.05em}
+.idxcard .region{font-size:11px;color:var(--faint);border:1px solid var(--line);border-radius:980px;padding:3px 10px}
+.idxcard h3{font-size:21px;font-weight:700;letter-spacing:-.02em;margin-bottom:3px}
+.idxcard .en{font-size:12px;color:var(--faint);margin-bottom:12px}
+.idxcard .desc{font-size:13px;color:var(--sub);line-height:1.6;margin-bottom:16px;min-height:62px}
+.idxcard .f{display:flex;gap:16px;font-size:11px;color:var(--faint);border-top:1px solid var(--line);padding-top:14px}
+.idxcard .f b{color:var(--ink);font-weight:600}
+.gsection{padding-top:20px}
+.gsection h2 .em{color:var(--blue)}
+/* 页脚 */
+footer{text-align:center;padding:40px 22px 60px;color:var(--faint);font-size:12px;border-top:1px solid var(--line);margin-top:40px}
+footer b{color:var(--sub);font-weight:600}
+/* 回到顶部 */
+#topBtn{position:fixed;right:24px;bottom:24px;width:44px;height:44px;border-radius:50%;background:var(--glass);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);
+  border:1px solid var(--line);box-shadow:var(--shadow);color:var(--blue);font-size:20px;cursor:pointer;opacity:0;pointer-events:none;transition:.25s;z-index:60}
+#topBtn.show{opacity:1;pointer-events:auto}
+@media(max-width:640px){
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .hero{padding:56px 22px 40px}
+  section{padding:34px 0}
+  .overview{padding:24px 20px}
+  nav .links{display:none}
+}
+@media print{
+  nav,#topBtn,.controls,.decadebar{display:none!important}
+  body{background:#fff}
+  section{page-break-inside:avoid}
+}
+</style></head><body>
+<nav><div class="wrap"><a class="back" href="00_汇总_音乐奖项总览.html">← 全部奖项</a>
+<div class="brand"><span class="dot"></span>音乐奖项档案 <span style="color:var(--faint);font-weight:400">/ Awards Archive</span></div>
+<div class="links"><a href="#overview">奖项简介</a><a href="#winners">历届获奖</a><a href="#footer">资料说明</a></div>
+</div></nav>
+<header class="hero"><div class="wrap">
+<div class="kicker">Award Profile · NO.16</div>
+<h1>十大劲歌金曲颁奖典礼<small>TVB Jade Solid Gold Best Ten Music Awards</small></h1>
+<p class="lead">香港电视颁奖礼的年度盛事，以最受欢迎男/女歌星和金曲金奖见证四大天王时代的辉煌。</p>
+<div class="meta"><span><b>中国香港</b></span><span>创办 <b>1984</b></span><span>最新 <b>2026</b></span><span>主办 <b>电视广播有限公司（TVB）</b></span></div>
+</div></header>
+<div class="stats"><div class="stat"><div class="n">32</div><div class="t">收录届次</div></div>
+<div class="stat"><div class="n">64</div><div class="t">核心奖项记录</div></div>
+<div class="stat"><div class="n">10</div><div class="t">获奖者 / 作品</div></div>
+<div class="stat"><div class="n">3</div><div class="t">核心奖项类别</div></div></div>
+<section id="overview"><div class="wrap"><h2>奖项简介</h2><div class="sub">About the award</div>
+<div class="overview"><p>十大劲歌金曲颁奖典礼由 TVB 主办，首届于 1984 年举行，是香港乐坛最具电视影响力的年度盛事。</p><p>奖项以&quot;最受欢迎男/女歌星&quot;和&quot;金曲金奖&quot;为核心，结合观众投票与评审意见。90 年代的&quot;四大天王&quot;时代，这里的竞争尤为激烈。</p><p>从谭咏麟、张国荣到刘德华、张学友、郭富城、黎明，再到陈奕迅、容祖儿，十大劲歌金曲承载了几代香港观众的集体记忆。</p>
+<div class="catgrid"><div class="catcard"><div class="cn">最受欢迎男歌星</div><div class="d">授予当年最受欢迎的香港男歌星，四大天王时代的焦点。</div></div><div class="catcard"><div class="cn">最受欢迎女歌星</div><div class="d">授予当年最受欢迎的香港女歌星。</div></div><div class="catcard"><div class="cn">金曲金奖</div><div class="d">从十大劲歌金曲中选出最高荣誉的一首。</div></div></div></div></div></section>
+<section id="winners"><div class="wrap"><h2>历届核心获奖者</h2>
+<div class="sub">第一届至今 · 按年份升序 · 仅收录最具代表性的核心大奖</div>
+<div class="controls"><div class="search"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4-4"/></svg>
+<input id="search" type="text" placeholder="搜索获奖者、作品或关键词…"></div>
+<div class="filters"><button class="on" data-f="all">全部</button><button data-f="最受欢迎男歌星">最受欢迎男歌星</button><button data-f="最受欢迎女歌星">最受欢迎女歌星</button><button data-f="金曲金奖">金曲金奖</button></div></div>
+<div class="sub" style="margin-bottom:8px">按年代快速定位 👇</div>
+<div class="decadebar" aria-label="年代快速跳转"><a href="#y0" data-decade="1980s">1980s<span class="c">6</span></a><a href="#y6" data-decade="1990s">1990s<span class="c">10</span></a><a href="#y16" data-decade="2000s">2000s<span class="c">10</span></a><a href="#y26" data-decade="2010s">2010s<span class="c">6</span></a></div>
+<div class="timeline"><div class="yr" id="y0" data-decade="1980s"><div class="yrhead"><span class="y">1984</span><span class="e">第1届</span></div><div class="awgrid"><article class="aw" data-cat="最受欢迎男歌星"><span class="cat">最受欢迎男歌星</span><a class="winner" href="../获奖人物档案/022_谭咏麟.html" title="查看 谭咏麟 人物档案" style="color:inherit">谭咏麟 <span style="font-size:11px;color:var(--blue);font-weight:500">↗人物档案</span></a><div class="work">—</div><div class="bio">香港歌坛校长，首届最受欢迎男歌星。</div></article><article class="aw" data-cat="最受欢迎女歌星"><span class="cat">最受欢迎女歌星</span><a class="winner" href="../获奖人物档案/017_梅艳芳.html" title="查看 梅艳芳 人物档案" style="color:inherit">梅艳芳 <span style="font-size:11px;color:var(--blue);font-weight:500">↗人物档案</span></a><div class="work">—</div><div class="bio">香港百变天后。</div></article></div></div><div class="yr" id="y1" data-decade="1980s"><div class="yrhead"><span class="y">1985</span><span class="e">第2届</span></div><div class="awgrid"><article class="aw" data-cat="最受欢迎男歌星"><span class="cat">最受欢迎男歌星</span><a class="winner" href="../获奖人物档案/022_谭咏麟.html" title="查看 谭咏麟 人物档案" style="color:inherit">谭咏麟 <span style="font-size:11px;color:var(--blue);font-weight:500">↗人物档案</span></a><div class="work">—</div><div class="bio">连续获奖。</div></article><article class="aw" data-cat="最受欢迎女歌星"><span class="cat">最受欢迎女歌星</span><a class="winner" href="../获奖人物档案/017_梅艳芳.html" title="查看 梅艳芳 人物档案" style="color:inherit">梅艳芳 <span style="font-size:11px;color:var(--blue);font-weight:500">↗人物档案</span></a><div class="work">—</div><div class="bio">连续获奖。</div></article></div></div><div class="yr" id="y2" data-decade="1980s"><div class="yrhead"><span class="y">1986</span><span class="e">第3届</span></div><div class="awgrid"><article class="aw" data-cat="最受欢迎男歌星"><span class="cat">最受欢迎男歌星</span><a class="winner" href="../获奖人物档案/022_谭咏麟.html" title="查看 谭咏麟 人物档案" style="color:inherit">谭咏麟 <span style="font-size:11px;color:var(--blue);font-weight:500">↗人物档案</span></a><div class="work">—</div><div class="bio">谭张争霸时代。</div></article><article class="aw" data-cat="最受欢迎女歌星"><span class="cat">最受欢迎女歌星</span><a class="winner" href="../获奖人物档案/017_梅艳芳.html" title="查看 梅艳芳 人物档案" style="color:inherit">梅艳芳 <span style="font-size:11px;color:var(--blue);font-weight:500">↗人物档案</span></a><div class="work">—</div><div class="bio">舞台天后。</div></article></div></div><div class="yr" id="y3" data-decade="1980s"><div class="yrhead"><span class="y">1987</span><span class="e">第4届</span></div><div class="awgrid"><article class="aw" data-cat="最受欢迎男歌星"><span class="cat">最受欢迎男歌星</span><a class="winner" href="../获奖人物档案/023_张国荣.html" title="查看 张国荣 人物档案" style="color:inherit">张国荣 <span style="font-size:11px;color:var(--blue);font-weight:500">↗人物档案</span></a><div class="work">—</div><div class="bio">哥哥获奖，谭张争霸白热化。</div></article><article class="aw" data-cat="最受欢迎女歌星"><span class="cat">最受欢迎女歌星</span><a class="winner" href="../获奖人物档案/017_梅艳芳.html" title="查看 梅艳芳 人物档案" style="color:inherit">梅艳芳 <span style="font-size:11px;color:var(--blue);font-weight:500">↗人物档案</span></a><div class="work">—</div><div class="bio">持续统治。</div></article></div></div><div class="yr" id="y4" data-decade="1980s"><div class="yrhead"><span class="y">1988</span><span class="e">第5届</span></div><div class="awgrid"><article class="aw" data-cat="最受欢迎男歌星"><span class="cat">最受欢迎男歌星</span><a class="winner" href="../获奖人物档案/023_张国荣.html" title="查看 张国荣 人物档案" style="color:inherit">张国荣 <span style="font-size:11px;color:var(--blue);font-weight:500">↗人物档案</span></a><div class="work">—</div><div class="bio">连续获奖后宣布退出竞争。</div></article><article class="aw" data-cat="最受欢迎女歌星"><span class="cat">最受欢迎女歌星</span><a class="winner" href="../获奖人物档案/017_梅艳芳.html" title="查看 梅艳芳 人物档案" style="color:inherit">梅艳芳 <span style="font-size:11px;color:var(--blue);font-weight:500">↗人物档案</span></a><div class="work">—</div><div class="bio">四连冠。</div></article></div></div><div class="yr" id="y5" data-decade="1980s"><div class="yrhead"><span class="y">1989</span><span class="e">第6届</span></div><div class="awgrid"><article class="aw" data-cat="最受欢迎男歌星"><span class="cat">最受欢迎男歌星</span><a class="winner" href="../获奖人物档案/010_刘德华.html" title="查看 刘德华 人物档案" style="color:inherit">刘德华 <span style="font-size:11px;color:var(--blue);font-weight:500">↗人物档案</span></a><div class="work">—</div><div class="bio">四大天王时代开启。</div></article><article class="aw" data-cat="最受欢迎女歌星"><span class="cat">最受欢迎女歌星</span><a class="winner" href="../获奖人物档案/017_梅艳芳.html" title="查看 梅艳芳 人物档案" style="color:inherit">梅艳芳 <span style="font-size:11px;color:var(--blue);font-weight:500">↗人物档案</span></a><div class="work">—</div><div class="bio">继续获奖。</div></article></div></div><div class="yr" id="y6" data-decade="1990s"><div class="yrhead"><span class="y">1990</span><span class="e">第7届</span></div><div class="awgrid"><article class="aw" data-cat="最受欢迎男歌星"><span class="cat">最受欢迎男歌星</span><a class="winner" href="../获奖人物档案/010_刘德华.html" title="查看 刘德华 人物档案" style="color:inherit">刘德华 <span style="font-size:11px;color:var(--blue);font-weight:500">↗人物档案</span></a><div class="work">—</div><div class="bio">天王之一。</div></article><article class="aw" data-cat="最受欢迎女歌星"><span class="cat">最受欢迎女歌星</span><a class="winner" href="../获奖人物档案/050_叶倩文.html" title="查看 叶倩文 人物档案" style="color:inherit">叶倩文 <span style="font-size:11px;color:var(--blue);font-weight:500">↗人物档案</span></a><div class="work">—</div><div class="bio">以《潇洒走一回》走红。</div></article></div></div><div class="yr" id="y7" data-decade="1990s"><div class="yrhead"><span class="y">1991</span><span class="e">第8届</span></div><div class="awgrid"><article class="aw" data-cat="最受欢迎男歌星"><span class="cat">最受欢迎男歌星</span><a class="winner" href="../获奖人物档案/010_刘德华.html" title="查看 刘德华 人物档案" style="color:inherit">刘德华 <span style="font-size:11px;color:var(--blue);font-weight:500">↗人物档案</span></a><div class="work">—</div><div class="bio">持续获奖。</div></article><article class="aw" data-cat="最受欢迎女歌星"><span class="cat">最受欢迎女歌星</span><a class="winner" href="../获奖人物档案/050_叶倩文.html" title="查看 叶倩文 人物档案" style="color:inherit">叶倩文 <span style="font-size:11px;color:var(--blue);font-weight:500">↗人物档案</span></a><div class="work">—</div><div class="bio">以《我不想说》获奖。</div></article></div></div><div class="yr" id="y8" data-decade="1990s"><div class="yrhead"><span class="y">1992</span><span class="e">第9届</span></div><div class="awgrid"><article class="aw" data-cat="最受欢迎男歌星"><span class="cat">最受欢迎男歌星</span><a class="winner" href="../获奖人物档案/010_刘德华.html" title="查看 刘德华 人物档案" style="color:inherit">刘德华 <span style="font-size:11px;color:var(--blue);font-weight:500">↗人物档案</span></a><div class="work">—</div><div class="bio">四大天王之首。</div></article><article class="aw" data-cat="最受欢迎女歌星"><span class="cat">最受欢迎女歌星</span><a class="winner" href="../获奖人物档案/050_叶倩文.html" title="查看 叶倩文 人物档案" style="color:inherit">叶倩文 <span style="font-size:11px;color:var(--blue);font-weight:500">↗人物档案</span></a><div class="work">—</div><div class="bio">以《情人知己》获奖。</div></article></div></div><div class="yr" id="y9" data-decade="1990s"><div class="yrhead"><span class="y">1993</span><span class="e">第10届</span></div><div class="awgrid"><article class="aw" data-cat="最受欢迎男歌星"><span class="cat">最受欢迎男歌星</span><a class="winner" href="../获奖人物档案/010_刘德华.html" title="查看 刘德华 人物档案" style="color:inherit">刘德华 <span style="font-size:11px;color:var(--blue);font-weight:500">↗人物档案</span></a><div class="work">—</div><div class="bio">连续获奖。</div></article><article class="aw" data-cat="最受欢迎女歌星"><span class="cat">最受欢迎女歌星</span><a class="winner" href="../获奖人物档案/050_叶倩文.html" title="查看 叶倩文 人物档案" style="color:inherit">叶倩文 <span style="font-size:11px;color:var(--blue);font-weight:500">↗人物档案</span></a><div class="work">—</div><div class="bio">持续获奖。</div></article></div></div><div class="yr" id="y10" data-decade="1990s"><div class="yrhead"><span class="y">1994</span><span class="e">第11届</span></div><div class="awgrid"><article class="aw" data-cat="最受欢迎男歌星"><span class="cat">最受欢迎男歌星</span><a class="winner" href="../获奖人物档案/010_刘德华.html" title="查看 刘德华 人物档案" style="color:inherit">刘德华 <span style="font-size:11px;color:var(--blue);font-weight:500">↗人物档案</span></a><div class="work">—</div><div class="bio">四大天王全盛期。</div></article><article class="aw" data-cat="最受欢迎女歌星"><span class="cat">最受欢迎女歌星</span><a class="winner" href="../获奖人物档案/007_王菲.html" title="查看 王菲 人物档案" style="color:inherit">王菲 <span style="font-size:11px;color:var(--blue);font-weight:500">↗人物档案</span></a><div class="work">—</div><div class="bio">以《梦中人》获奖。</div></article></div></div><div class="yr" id="y11" data-decade="1990s"><div class="yrhead"><span class="y">1995</span><span class="e">第12届</span></div><div class="awgrid"><article class="aw" data-cat="最受欢迎男歌星"><span class="cat">最受欢迎男歌星</span><a class="winner" href="../获奖人物档案/010_刘德华.html" title="查看 刘德华 人物档案" style="color:inherit">刘德华 <span style="font-size:11px;color:var(--blue);font-weight:500">↗人物档案</span></a><div class="work">—</div><div class="bio">天王地位稳固。</div></article><article class="aw" data-cat="最受欢迎女歌星"><span class="cat">最受欢迎女歌星</span><a class="winner" href="../获奖人物档案/007_王菲.html" title="查看 王菲 人物档案" style="color:inherit">王菲 <span style="font-size:11px;color:var(--blue);font-weight:500">↗人物档案</span></a><div class="work">—</div><div class="bio">天后崛起。</div></article></div></div><div class="yr" id="y12" data-decade="1990s"><div class="yrhead"><span class="y">1996</span><span class="e">第13届</span></div><div class="awgrid"><article class="aw" data-cat="最受欢迎男歌星"><span class="cat">最受欢迎男歌星</span><a class="winner" href="../获奖人物档案/027_郭富城.html" title="查看 郭富城 人物档案" style="color:inherit">郭富城 <span style="font-size:11px;color:var(--blue);font-weight:500">↗人物档案</span></a><div class="work">—</div><div class="bio">四大天王之一，以舞技著称。</div></article><article class="aw" data-cat="最受欢迎女歌星"><span class="cat">最受欢迎女歌星</span><a class="winner" href="../获奖人物档案/007_王菲.html" title="查看 王菲 人物档案" style="color:inherit">王菲 <span style="font-size:11px;color:var(--blue);font-weight:500">↗人物档案</span></a><div class="work">—</div><div class="bio">持续获奖。</div></article></div></div><div class="yr" id="y13" data-decade="1990s"><div class="yrhead"><span class="y">1997</span><span class="e">第14届</span></div><div class="awgrid"><article class="aw" data-cat="最受欢迎男歌星"><span class="cat">最受欢迎男歌星</span><a class="winner" href="../获奖人物档案/027_郭富城.html" title="查看 郭富城 人物档案" style="color:inherit">郭富城 <span style="font-size:11px;color:var(--blue);font-weight:500">↗人物档案</span></a><div class="work">—</div><div class="bio">连续获奖。</div></article><article class="aw" data-cat="最受欢迎女歌星"><span class="cat">最受欢迎女歌星</span><a class="winner" href="../获奖人物档案/007_王菲.html" title="查看 王菲 人物档案" style="color:inherit">王菲 <span style="font-size:11px;color:var(--blue);font-weight:500">↗人物档案</span></a><div class="work">—</div><div class="bio">以《你快乐（所以我快乐）》获奖。</div></article></div></div><div class="yr" id="y14" data-decade="1990s"><div class="yrhead"><span class="y">1998</span><span class="e">第15届</span></div><div class="awgrid"><article class="aw" data-cat="最受欢迎男歌星"><span class="cat">最受欢迎男歌星</span><a class="winner" href="../获奖人物档案/027_郭富城.html" title="查看 郭富城 人物档案" style="color:inherit">郭富城 <span style="font-size:11px;color:var(--blue);font-weight:500">↗人物档案</span></a><div class="work">—</div><div class="bio">劲歌热舞代表。</div></article><article class="aw" data-cat="最受欢迎女歌星"><span class="cat">最受欢迎女歌星</span><a class="winner" href="../获奖人物档案/007_王菲.html" title="查看 王菲 人物档案" style="color:inherit">王菲 <span style="font-size:11px;color:var(--blue);font-weight:500">↗人物档案</span></a><div class="work">—</div><div class="bio">以《红豆》获奖。</div></article></div></div><div class="yr" id="y15" data-decade="1990s"><div class="yrhead"><span class="y">1999</span><span class="e">第16届</span></div><div class="awgrid"><article class="aw" data-cat="最受欢迎男歌星"><span class="cat">最受欢迎男歌星</span><a class="winner" href="../获奖人物档案/010_刘德华.html" title="查看 刘德华 人物档案" style="color:inherit">刘德华 <span style="font-size:11px;color:var(--blue);font-weight:500">↗人物档案</span></a><div class="work">—</div><div class="bio">再度获奖。</div></article><article class="aw" data-cat="最受欢迎女歌星"><span class="cat">最受欢迎女歌星</span><a class="winner" href="../获奖人物档案/007_王菲.html" title="查看 王菲 人物档案" style="color:inherit">王菲 <span style="font-size:11px;color:var(--blue);font-weight:500">↗人物档案</span></a><div class="work">—</div><div class="bio">以《给自己的情书》获奖。</div></article></div></div><div class="yr" id="y16" data-decade="2000s"><div class="yrhead"><span class="y">2000</span><span class="e">第17届</span></div><div class="awgrid"><article class="aw" data-cat="最受欢迎男歌星"><span class="cat">最受欢迎男歌星</span><a class="winner" href="../获奖人物档案/027_郭富城.html" title="查看 郭富城 人物档案" style="color:inherit">郭富城 <span style="font-size:11px;color:var(--blue);font-weight:500">↗人物档案</span></a><div class="work">—</div><div class="bio">持续获奖。</div></article><article class="aw" data-cat="最受欢迎女歌星"><span class="cat">最受欢迎女歌星</span><a class="winner" href="../获奖人物档案/081_陈慧琳.html" title="查看 陈慧琳 人物档案" style="color:inherit">陈慧琳 <span style="font-size:11px;color:var(--blue);font-weight:500">↗人物档案</span></a><div class="work">—</div><div class="bio">香港天后，以跳舞歌曲走红。</div></article></div></div><div class="yr" id="y17" data-decade="2000s"><div class="yrhead"><span class="y">2001</span><span class="e">第18届</span></div><div class="awgrid"><article class="aw" data-cat="最受欢迎男歌星"><span class="cat">最受欢迎男歌星</span><a class="winner" href="../获奖人物档案/027_郭富城.html" title="查看 郭富城 人物档案" style="color:inherit">郭富城 <span style="font-size:11px;color:var(--blue);font-weight:500">↗人物档案</span></a><div class="work">—</div><div class="bio">劲歌王。</div></article><article class="aw" data-cat="最受欢迎女歌星"><span class="cat">最受欢迎女歌星</span><a class="winner" href="../获奖人物档案/081_陈慧琳.html" title="查看 陈慧琳 人物档案" style="color:inherit">陈慧琳 <span style="font-size:11px;color:var(--blue);font-weight:500">↗人物档案</span></a><div class="work">—</div><div class="bio">以《记事本》获奖。</div></article></div></div><div class="yr" id="y18" data-decade="2000s"><div class="yrhead"><span class="y">2002</span><span class="e">第19届</span></div><div class="awgrid"><article class="aw" data-cat="最受欢迎男歌星"><span class="cat">最受欢迎男歌星</span><a class="winner" href="../获奖人物档案/027_郭富城.html" title="查看 郭富城 人物档案" style="color:inherit">郭富城 <span style="font-size:11px;color:var(--blue);font-weight:500">↗人物档案</span></a><div class="work">—</div><div class="bio">持续获奖。</div></article><article class="aw" data-cat="最受欢迎女歌星"><span class="cat">最受欢迎女歌星</span><a class="winner" href="../获奖人物档案/081_陈慧琳.html" title="查看 陈慧琳 人物档案" style="color:inherit">陈慧琳 <span style="font-size:11px;color:var(--blue);font-weight:500">↗人物档案</span></a><div class="work">—</div><div class="bio">天后之一。</div></article></div></div><div class="yr" id="y19" data-decade="2000s"><div class="yrhead"><span class="y">2003</span><span class="e">第20届</span></div><div class="awgrid"><article class="aw" data-cat="最受欢迎男歌星"><span class="cat">最受欢迎男歌星</span><a class="winner" href="../获奖人物档案/010_刘德华.html" title="查看 刘德华 人物档案" style="color:inherit">刘德华 <span style="font-size:11px;color:var(--blue);font-weight:500">↗人物档案</span></a><div class="work">—</div><div class="bio">以《练习》获奖。</div></article><article class="aw" data-cat="最受欢迎女歌星"><span class="cat">最受欢迎女歌星</span><a class="winner" href="../获奖人物档案/005_容祖儿.html" title="查看 容祖儿 人物档案" style="color:inherit">容祖儿 <span style="font-size:11px;color:var(--blue);font-weight:500">↗人物档案</span></a><div class="work">—</div><div class="bio">以《我的骄傲》走红。</div></article></div></div><div class="yr" id="y20" data-decade="2000s"><div class="yrhead"><span class="y">2004</span><span class="e">第21届</span></div><div class="awgrid"><article class="aw" data-cat="最受欢迎男歌星"><span class="cat">最受欢迎男歌星</span><a class="winner" href="../获奖人物档案/010_刘德华.html" title="查看 刘德华 人物档案" style="color:inherit">刘德华 <span style="font-size:11px;color:var(--blue);font-weight:500">↗人物档案</span></a><div class="work">—</div><div class="bio">持续获奖。</div></article><article class="aw" data-cat="最受欢迎女歌星"><span class="cat">最受欢迎女歌星</span><a class="winner" href="../获奖人物档案/005_容祖儿.html" title="查看 容祖儿 人物档案" style="color:inherit">容祖儿 <span style="font-size:11px;color:var(--blue);font-weight:500">↗人物档案</span></a><div class="work">—</div><div class="bio">以《心花怒放》获奖。</div></article></div></div><div class="yr" id="y21" data-decade="2000s"><div class="yrhead"><span class="y">2005</span><span class="e">第22届</span></div><div class="awgrid"><article class="aw" data-cat="最受欢迎男歌星"><span class="cat">最受欢迎男歌星</span><a class="winner" href="../获奖人物档案/027_郭富城.html" title="查看 郭富城 人物档案" style="color:inherit">郭富城 <span style="font-size:11px;color:var(--blue);font-weight:500">↗人物档案</span></a><div class="work">—</div><div class="bio">劲歌王。</div></article><article class="aw" data-cat="最受欢迎女歌星"><span class="cat">最受欢迎女歌星</span><a class="winner" href="../获奖人物档案/005_容祖儿.html" title="查看 容祖儿 人物档案" style="color:inherit">容祖儿 <span style="font-size:11px;color:var(--blue);font-weight:500">↗人物档案</span></a><div class="work">—</div><div class="bio">以《痛爱》获奖。</div></article></div></div><div class="yr" id="y22" data-decade="2000s"><div class="yrhead"><span class="y">2006</span><span class="e">第23届</span></div><div class="awgrid"><article class="aw" data-cat="最受欢迎男歌星"><span class="cat">最受欢迎男歌星</span><a class="winner" href="../获奖人物档案/001_陈奕迅.html" title="查看 陈奕迅 人物档案" style="color:inherit">陈奕迅 <span style="font-size:11px;color:var(--blue);font-weight:500">↗人物档案</span></a><div class="work">—</div><div class="bio">以《浮夸》获奖。</div></article><article class="aw" data-cat="最受欢迎女歌星"><span class="cat">最受欢迎女歌星</span><a class="winner" href="../获奖人物档案/005_容祖儿.html" title="查看 容祖儿 人物档案" style="color:inherit">容祖儿 <span style="font-size:11px;color:var(--blue);font-weight:500">↗人物档案</span></a><div class="work">—</div><div class="bio">以《小小》获奖。</div></article></div></div><div class="yr" id="y23" data-decade="2000s"><div class="yrhead"><span class="y">2007</span><span class="e">第24届</span></div><div class="awgrid"><article class="aw" data-cat="最受欢迎男歌星"><span class="cat">最受欢迎男歌星</span><a class="winner" href="../获奖人物档案/001_陈奕迅.html" title="查看 陈奕迅 人物档案" style="color:inherit">陈奕迅 <span style="font-size:11px;color:var(--blue);font-weight:500">↗人物档案</span></a><div class="work">—</div><div class="bio">以《富士山下》获奖。</div></article><article class="aw" data-cat="最受欢迎女歌星"><span class="cat">最受欢迎女歌星</span><a class="winner" href="../获奖人物档案/005_容祖儿.html" title="查看 容祖儿 人物档案" style="color:inherit">容祖儿 <span style="font-size:11px;color:var(--blue);font-weight:500">↗人物档案</span></a><div class="work">—</div><div class="bio">以《爱怪物的你》获奖。</div></article></div></div><div class="yr" id="y24" data-decade="2000s"><div class="yrhead"><span class="y">2008</span><span class="e">第25届</span></div><div class="awgrid"><article class="aw" data-cat="最受欢迎男歌星"><span class="cat">最受欢迎男歌星</span><a class="winner" href="../获奖人物档案/001_陈奕迅.html" title="查看 陈奕迅 人物档案" style="color:inherit">陈奕迅 <span style="font-size:11px;color:var(--blue);font-weight:500">↗人物档案</span></a><div class="work">—</div><div class="bio">以《路…一直都在》获奖。</div></article><article class="aw" data-cat="最受欢迎女歌星"><span class="cat">最受欢迎女歌星</span><a class="winner" href="../获奖人物档案/005_容祖儿.html" title="查看 容祖儿 人物档案" style="color:inherit">容祖儿 <span style="font-size:11px;color:var(--blue);font-weight:500">↗人物档案</span></a><div class="work">—</div><div class="bio">以《陪我长大》获奖。</div></article></div></div><div class="yr" id="y25" data-decade="2000s"><div class="yrhead"><span class="y">2009</span><span class="e">第26届</span></div><div class="awgrid"><article class="aw" data-cat="最受欢迎男歌星"><span class="cat">最受欢迎男歌星</span><a class="winner" href="../获奖人物档案/001_陈奕迅.html" title="查看 陈奕迅 人物档案" style="color:inherit">陈奕迅 <span style="font-size:11px;color:var(--blue);font-weight:500">↗人物档案</span></a><div class="work">—</div><div class="bio">以《七百年后》获奖。</div></article><article class="aw" data-cat="最受欢迎女歌星"><span class="cat">最受欢迎女歌星</span><a class="winner" href="../获奖人物档案/005_容祖儿.html" title="查看 容祖儿 人物档案" style="color:inherit">容祖儿 <span style="font-size:11px;color:var(--blue);font-weight:500">↗人物档案</span></a><div class="work">—</div><div class="bio">持续获奖。</div></article></div></div><div class="yr" id="y26" data-decade="2010s"><div class="yrhead"><span class="y">2010</span><span class="e">第27届</span></div><div class="awgrid"><article class="aw" data-cat="最受欢迎男歌星"><span class="cat">最受欢迎男歌星</span><a class="winner" href="../获奖人物档案/001_陈奕迅.html" title="查看 陈奕迅 人物档案" style="color:inherit">陈奕迅 <span style="font-size:11px;color:var(--blue);font-weight:500">↗人物档案</span></a><div class="work">—</div><div class="bio">以《陀飞轮》获奖。</div></article><article class="aw" data-cat="最受欢迎女歌星"><span class="cat">最受欢迎女歌星</span><a class="winner" href="../获奖人物档案/005_容祖儿.html" title="查看 容祖儿 人物档案" style="color:inherit">容祖儿 <span style="font-size:11px;color:var(--blue);font-weight:500">↗人物档案</span></a><div class="work">—</div><div class="bio">以《桃色冒险》获奖。</div></article></div></div><div class="yr" id="y27" data-decade="2010s"><div class="yrhead"><span class="y">2011</span><span class="e">第28届</span></div><div class="awgrid"><article class="aw" data-cat="最受欢迎男歌星"><span class="cat">最受欢迎男歌星</span><a class="winner" href="../获奖人物档案/001_陈奕迅.html" title="查看 陈奕迅 人物档案" style="color:inherit">陈奕迅 <span style="font-size:11px;color:var(--blue);font-weight:500">↗人物档案</span></a><div class="work">—</div><div class="bio">以《六月飞霜》获奖。</div></article><article class="aw" data-cat="最受欢迎女歌星"><span class="cat">最受欢迎女歌星</span><a class="winner" href="../获奖人物档案/005_容祖儿.html" title="查看 容祖儿 人物档案" style="color:inherit">容祖儿 <span style="font-size:11px;color:var(--blue);font-weight:500">↗人物档案</span></a><div class="work">—</div><div class="bio">以《花千树》获奖。</div></article></div></div><div class="yr" id="y28" data-decade="2010s"><div class="yrhead"><span class="y">2012</span><span class="e">第29届</span></div><div class="awgrid"><article class="aw" data-cat="最受欢迎男歌星"><span class="cat">最受欢迎男歌星</span><a class="winner" href="../获奖人物档案/001_陈奕迅.html" title="查看 陈奕迅 人物档案" style="color:inherit">陈奕迅 <span style="font-size:11px;color:var(--blue);font-weight:500">↗人物档案</span></a><div class="work">—</div><div class="bio">以《重口味》获奖。</div></article><article class="aw" data-cat="最受欢迎女歌星"><span class="cat">最受欢迎女歌星</span><a class="winner" href="../获奖人物档案/005_容祖儿.html" title="查看 容祖儿 人物档案" style="color:inherit">容祖儿 <span style="font-size:11px;color:var(--blue);font-weight:500">↗人物档案</span></a><div class="work">—</div><div class="bio">以《强势》获奖。</div></article></div></div><div class="yr" id="y29" data-decade="2010s"><div class="yrhead"><span class="y">2013</span><span class="e">第30届</span></div><div class="awgrid"><article class="aw" data-cat="最受欢迎男歌星"><span class="cat">最受欢迎男歌星</span><a class="winner" href="../获奖人物档案/001_陈奕迅.html" title="查看 陈奕迅 人物档案" style="color:inherit">陈奕迅 <span style="font-size:11px;color:var(--blue);font-weight:500">↗人物档案</span></a><div class="work">—</div><div class="bio">以《任我行》获奖。</div></article><article class="aw" data-cat="最受欢迎女歌星"><span class="cat">最受欢迎女歌星</span><a class="winner" href="../获奖人物档案/005_容祖儿.html" title="查看 容祖儿 人物档案" style="color:inherit">容祖儿 <span style="font-size:11px;color:var(--blue);font-weight:500">↗人物档案</span></a><div class="work">—</div><div class="bio">以《天窗》获奖。</div></article></div></div><div class="yr" id="y30" data-decade="2010s"><div class="yrhead"><span class="y">2014</span><span class="e">第31届</span></div><div class="awgrid"><article class="aw" data-cat="最受欢迎男歌星"><span class="cat">最受欢迎男歌星</span><a class="winner" href="../获奖人物档案/001_陈奕迅.html" title="查看 陈奕迅 人物档案" style="color:inherit">陈奕迅 <span style="font-size:11px;color:var(--blue);font-weight:500">↗人物档案</span></a><div class="work">—</div><div class="bio">以《无条件》获奖。</div></article><article class="aw" data-cat="最受欢迎女歌星"><span class="cat">最受欢迎女歌星</span><a class="winner" href="../获奖人物档案/005_容祖儿.html" title="查看 容祖儿 人物档案" style="color:inherit">容祖儿 <span style="font-size:11px;color:var(--blue);font-weight:500">↗人物档案</span></a><div class="work">—</div><div class="bio">持续获奖。</div></article></div></div><div class="yr" id="y31" data-decade="2010s"><div class="yrhead"><span class="y">2015</span><span class="e">第32届</span></div><div class="awgrid"><article class="aw" data-cat="最受欢迎男歌星"><span class="cat">最受欢迎男歌星</span><a class="winner" href="../获奖人物档案/001_陈奕迅.html" title="查看 陈奕迅 人物档案" style="color:inherit">陈奕迅 <span style="font-size:11px;color:var(--blue);font-weight:500">↗人物档案</span></a><div class="work">—</div><div class="bio">以《无条件》获奖。</div></article><article class="aw" data-cat="最受欢迎女歌星"><span class="cat">最受欢迎女歌星</span><a class="winner" href="../获奖人物档案/005_容祖儿.html" title="查看 容祖儿 人物档案" style="color:inherit">容祖儿 <span style="font-size:11px;color:var(--blue);font-weight:500">↗人物档案</span></a><div class="work">—</div><div class="bio">持续获奖。</div></article></div></div></div>
+<div class="empty" id="empty" style="display:none">没有匹配的获奖记录，换个关键词试试。</div>
+</div></section>
+<footer id="footer"><div class="wrap"><p><b>资料说明</b> · 本档案聚焦各奖项最具代表性的核心大奖，第一届至今按年份整理。获奖者简介包含背景、代表作与主要贡献。</p>
+<p style="margin-top:8px">部分早期届次的奖项设置与归属存在不同口径，以主流权威资料为准；作品名与人名以通用译名为准。检索整理截至 2026 年 12 月。</p>
+<p style="margin-top:14px">音乐奖项档案 · 整理日期 2026-12-22 · 供人物了解与内容研究使用</p></div></footer>
+<button id="topBtn" title="回到顶部">↑</button>
+<script>
+function filterAwards(){
+  var q=(document.getElementById('search')?.value||'').toLowerCase().trim();
+  var cat=window._cat||'all';
+  var cards=document.querySelectorAll('.aw');
+  var vis=0;
+  cards.forEach(function(c){
+    var t=(c.textContent||'').toLowerCase();
+    var ct=c.getAttribute('data-cat')||'';
+    var ok=(!q||t.indexOf(q)>=0)&&(cat==='all'||ct===cat);
+    c.style.display=ok?'':'none';
+    if(ok)vis++;
+  });
+  document.querySelectorAll('.yr').forEach(function(y){
+    var any=Array.from(y.querySelectorAll('.aw')).some(function(c){return c.style.display!=='none';});
+    y.style.display=any?'':'none';
+  });
+  var e=document.getElementById('empty');
+  if(e)e.style.display=vis?'none':'block';
+  // 高亮
+  if(q){
+    cards.forEach(function(c){
+      if(c.dataset.orig===undefined)c.dataset.orig=c.innerHTML;
+      c.innerHTML=c.dataset.orig;
+      var re=new RegExp('('+q.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+')','ig');
+      c.innerHTML=c.dataset.orig.replace(re,'<mark>$1</mark>');
+    });
+  }else{
+    cards.forEach(function(c){if(c.dataset.orig!==undefined)c.innerHTML=c.dataset.orig;});
+  }
+}
+document.addEventListener('DOMContentLoaded',function(){
+  var inp=document.getElementById('search');
+  if(inp)inp.addEventListener('input',filterAwards);
+  document.querySelectorAll('.filters button').forEach(function(b){
+    b.addEventListener('click',function(){
+      document.querySelectorAll('.filters button').forEach(function(x){x.classList.remove('on');});
+      b.classList.add('on');window._cat=b.getAttribute('data-f');filterAwards();
+    });
+  });
+  var btn=document.getElementById('topBtn');
+  var dlinks=document.querySelectorAll('.decadebar a');
+  function updateDecade(){
+    if(!dlinks.length)return;
+    var cur='';
+    document.querySelectorAll('.yr').forEach(function(y){
+      if(y.style.display==='none')return;
+      if(y.getBoundingClientRect().top<=160)cur=y.getAttribute('data-decade');
+    });
+    dlinks.forEach(function(a){
+      a.classList.toggle('on',a.getAttribute('data-decade')===cur);
+    });
+  }
+  window.addEventListener('scroll',function(){btn.classList.toggle('show',window.scrollY>400);updateDecade();},{passive:true});
+  btn.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+  updateDecade();
+});
+</script></body></html>
